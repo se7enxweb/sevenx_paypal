@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/sevenx_paypal",
     "description": "PayPal Checkout for Exponential: PayPal's current REST APIs (Orders v2, Payments v2, Webhooks v1) with the PayPal JS SDK buttons (PayPal, Pay Later and cards where PayPal offers them). A shop payment gateway, buttons for any page, authorize-then-capture, refunds, verified and idempotent webhooks, and a status page in the administration. Credentials live in the kernel's secret store, never in INI files. Not the classic ezpaypal, IPN or NVP integration.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "Exponential",
         "extension",
@@ -33,10 +33,11 @@
         "ext-curl": "*",
         "ext-json": "*",
         "ext-openssl": "*",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "minimum-stability": "stable",
     "extra": {
+        "exponential-extension-name": "sevenx_paypal",
         "ezpublish-legacy-extension-name": "sevenx_paypal"
     }
 }
