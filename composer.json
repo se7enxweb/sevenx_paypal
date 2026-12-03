@@ -37,6 +37,7 @@
     },
     "minimum-stability": "stable",
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "sevenx_paypal",
         "ezpublish-legacy-extension-name": "sevenx_paypal"
     }
